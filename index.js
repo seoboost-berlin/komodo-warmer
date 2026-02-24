@@ -10,59 +10,18 @@ const APPS_SCRIPT_URL = process.env.APPS_SCRIPT_URL; // URL Web App GAS /exec
 
 /* ====== KONFIG DOMAIN/PROXY/UA ====== */
 const DOMAINS_MAP = {
-  id: "https://nyuhbalivillas.com/",
-  au: "https://nyuhbalivillas.com/",
-  sg: "https://nyuhbalivillas.com/",
-  uk: "https://nyuhbalivillas.com/",
-  br: "https://nyuhbalivillas.com/",
-  fl: "https://nyuhbalivillas.com/",
-  in: "https://nyuhbalivillas.com/",
-  de: "https://nyuhbalivillas.com/",
-  nl: "https://nyuhbalivillas.com/",
-  dk: "https://nyuhbalivillas.com/",
-  es: "https://nyuhbalivillas.com/",
-  us: "https://nyuhbalivillas.com/",
-  fr: "https://nyuhbalivillas.com/",
-  ca: "https://nyuhbalivillas.com/",
-  mx: "https://nyuhbalivillas.com/",
+  au: "https://diving-komodo.com/",
+  us: "https://diving-komodo.com/",
 };
 
 const PROXIES = {
-  id: process.env.BRD_PROXY_ID, // Indonesia
   au: process.env.BRD_PROXY_AU, // Australia
-  ae: process.env.BRD_PROXY_AE, // UAE
-  sg: process.env.BRD_PROXY_SG, // Singapore
-  uk: process.env.BRD_PROXY_UK, // United Kingdom
-  br: process.env.BRD_PROXY_BR, // Brazil
-  fl: process.env.BRD_PROXY_FL, // Finland
-  in: process.env.BRD_PROXY_IN, // India
-  de: process.env.BRD_PROXY_DE, // Germany
-  nl: process.env.BRD_PROXY_NL, // Netherlands
-  dk: process.env.BRD_PROXY_DK, // Denmark
-  es: process.env.BRD_PROXY_ES, // Spain
   us: process.env.BRD_PROXY_US, // USA
-  fr: process.env.BRD_PROXY_FR, // France
-  ca: process.env.BRD_PROXY_CA, // Canada
-  mx: process.env.BRD_PROXY_MX, // Mexico
 };
 
 const USER_AGENTS = {
-  id: "Nyuhbalivillas-CacheWarmer-ID/1.0",
-  au: "Nyuhbalivillas-CacheWarmer-AU/1.0",
-  ae: "Nyuhbalivillas-CacheWarmer-AE/1.0",
-  sg: "Nyuhbalivillas-CacheWarmer-SG/1.0",
-  uk: "Nyuhbalivillas-CacheWarmer-UK/1.0",
-  br: "Nyuhbalivillas-CacheWarmer-BR/1.0",
-  fl: "Nyuhbalivillas-CacheWarmer-FL/1.0",
-  in: "Nyuhbalivillas-CacheWarmer-IN/1.0",
-  de: "Nyuhbalivillas-CacheWarmer-DE/1.0",
-  nl: "Nyuhbalivillas-CacheWarmer-NL/1.0",
-  dk: "Nyuhbalivillas-CacheWarmer-DK/1.0",
-  es: "Nyuhbalivillas-CacheWarmer-ES/1.0",
-  us: "Nyuhbalivillas-CacheWarmer-US/1.0",
-  fr: "Nyuhbalivillas-CacheWarmer-FR/1.0",
-  ca: "Nyuhbalivillas-CacheWarmer-CA/1.0",
-  mx: "Nyuhbalivillas-CacheWarmer-MX/1.0",
+  au: "Diving-komodo-CacheWarmer-AU/1.0",
+  us: "Diving-komodo-CacheWarmer-US/1.0",
 };
 
 /* ====== CLOUDFLARE (opsional) ====== */
